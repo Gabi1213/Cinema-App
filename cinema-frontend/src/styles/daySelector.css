@@ -1,0 +1,42 @@
+.day-selector {
+    display: flex;
+    gap: 12px;
+    margin-bottom: 32px;
+}
+
+.day-btn {
+    padding: 10px 16px;
+    background: white;
+    border: 1px solid #d1d5db;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: 600;
+    color: #374151;
+}
+
+.day-btn:hover {
+    background-color: #e5e7eb;
+}
+
+.day-btn.active {
+    background-color: #1f6feb;
+    color: white;
+    border-color: #1f6feb;
+}
+.day-tabs {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.day-tabs button {
+    padding: 6px 12px;
+    border: none;
+    background: #e0e0e0;
+    cursor: pointer;
+}
+
+.day-tabs button.active {
+    background: #0a58ca;
+    color: white;
+}

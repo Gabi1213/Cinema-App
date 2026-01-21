@@ -1,0 +1,11 @@
+
+GET http://localhost:8080/api/movie-instances/by-date?date=2026-01-01
+Content-Type: application/json
+
+
+###
+### GET request to example server
+GET http://localhost:8080/api/movies/2
+
+
+###POST http://localhost:8080/api/movie-instances/by-date
